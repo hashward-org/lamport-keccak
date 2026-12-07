@@ -1,0 +1,24 @@
+{
+  "name": "lamport-keccak",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lamport one-time signatures over keccak256: specification, TypeScript and Solidity reference implementations, and test vectors.",
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "git+https://github.com/hashward-org/lamport-keccak.git" },
+  "scripts": {
+    "test": "vitest run",
+    "vectors": "tsx scripts/vectors.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@scure/bip39": "^2.4.0",
+    "viem": "^2.58.10"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
