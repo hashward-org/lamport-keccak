@@ -37,6 +37,7 @@ The full version, with verification and word handling, is [src/lamport.ts](src/l
 ```sh
 npm install
 npm test            # checks the reference against the vectors and its own properties
+forge test          # checks the Solidity verifier against the same vectors
 npm run vectors     # regenerates vectors/lamport.json
 ```
 
